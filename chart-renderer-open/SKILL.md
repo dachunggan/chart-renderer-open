@@ -5,7 +5,7 @@ description: Render structured data into polished, self-contained HTML pages wit
 metadata:
   openclaw:
     emoji: "📊"
-    homepage: https://github.com/openclaw/chart-renderer-open
+    homepage: https://github.com/dachunggan/chart-renderer-open
 trigger_keywords:
   - chart
   - render chart

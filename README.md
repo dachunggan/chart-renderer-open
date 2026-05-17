@@ -46,7 +46,7 @@ All data injection uses JSON — safe, no XSS risk from template interpolation.
 
 ## Adding a Custom Chart Type
 
-1. Create `{typeName}.css`, `{typeName}.js`, `{typeName}.md` under `templates/types/`
+1. Create `{typeName}.css`, `{typeName}.js`, `{typeName}.md` under `chart-renderer-open/templates/types/`
 2. In the JS file, register your renderer:
    ```javascript
    registerRenderer('typeName', function(data, uid) {
@@ -55,7 +55,7 @@ All data injection uses JSON — safe, no XSS risk from template interpolation.
      // optional: post-render logic (e.g., Chart.js init)
    });
    ```
-3. Add a mapping entry in `templates/registry.json`
+3. Add a mapping entry in `chart-renderer-open/templates/registry.json`
 4. Document the data format in your `.md` file
 
 ## Requirements
@@ -115,7 +115,7 @@ openclaw skills install chart-renderer-open
 
 ## 自定义图表类型
 
-1. 在 `templates/types/` 下创建 `{typeName}.css`、`{typeName}.js`、`{typeName}.md`
+1. 在 `chart-renderer-open/templates/types/` 下创建 `{typeName}.css`、`{typeName}.js`、`{typeName}.md`
 2. 在 JS 文件中注册渲染器：
    ```javascript
    registerRenderer('typeName', function(data, uid) {
@@ -124,7 +124,7 @@ openclaw skills install chart-renderer-open
      // 可选：渲染后逻辑（如 Chart.js 初始化）
    });
    ```
-3. 在 `templates/registry.json` 中添加映射
+3. 在 `chart-renderer-open/templates/registry.json` 中添加映射
 4. 在 `.md` 文件中编写数据格式说明
 
 ## 系统要求
